@@ -12,7 +12,7 @@ NovaTech Solutions Inc. is a B2B SaaS company headquartered in San Jose, Califor
 **Founded:** 2018  
 **Employees:** ~42 FTEs (entering FY2024)  
 **Stage:** Series B ($28M raised; last round closed Q3 2022)  
-**Revenue Model:** Subscription SaaS (85% of revenue), Professional Services (12%), Support (3%)
+**Revenue Model:** Subscription SaaS (75% of revenue), Professional Services (15%), Support (10%)
 
 ---
 
@@ -49,36 +49,37 @@ NovaTech Solutions Inc. is a B2B SaaS company headquartered in San Jose, Califor
 4. Delayed implementation start pushing PS revenue recognition
 
 ### Cost Structure Dynamics
-- **70% of expenses are people costs** (salaries, benefits, commissions)
+- **About 63% of operating expenses are people costs** (salaries, benefits, commissions)
 - Infrastructure costs scale with customer data volume and API usage
 - Marketing spend is lumpy — major campaigns in H2 (Q3 conference, Q4 digital push)
-- T&E spikes predictably in Q1 (SKO) and Q2/Q4 (customer events)
+- T&E is highest in Q2 (SKO in April) and Q4 (customer events)
+- The budget already includes these seasonal patterns
 
 ---
 
 ## Key Business Events FY2024
 
 ### Q1 2024 (Jan–Mar)
-- Sales Kickoff (SKO) event scheduled for April — preparation costs begin in Q1
+- March: CFO approved up to $5,000 extra to move the April Sales Kickoff (SKO) from the San Jose office to Las Vegas
 - Two new Engineering hires onboarded (backfill for 2023 attrition)
-- Annual audit fieldwork begins Q1 (legal/audit fees elevated)
+- Annual audit fieldwork begins Q1 (fees are spread evenly over the year)
 
 ### Q2 2024 (Apr–Jun)
-- SKO held in Las Vegas (April) — significant T&E spike expected
+- SKO held in Las Vegas (April 8-10) — Sales T&E ran over the original budget, within the $5,000 approved in March
+- June: CEO and CFO approved up to $90,000 extra for Q3 marketing
 - Two new Sales hires ramping
 - Customer Advisory Board (CAB) meeting Q2
 
 ### Q3 2024 (Jul–Sep)
-- **Major brand campaign launched** targeting financial services vertical
-- Annual user conference sponsorship (NovaSummit 2024) — Marketing's largest single spend of the year
-- Q3 historically shows the highest marketing variance due to event timing
-- **Known Issue:** A large financial services customer (representing ~$420K ARR) went through M&A in Q2; churn risk materialized in Q3, creating SaaS revenue headwind.
+- **Major brand campaign launched** targeting financial services vertical, with a larger presence at the annual user conference (NovaSummit 2024)
+- Marketing ran over the original budget in all three months, within the $90,000 approved in June
+- **Known Issue:** A large financial services customer (representing ~$420K ARR) went through M&A in Q2 and cancelled effective July 1, which removed about $35K of SaaS revenue per month. Several new enterprise customers also went live in October instead of July, which accounts for the rest of the Q3 SaaS miss and for the recovery in Q4. Neither was expected in the budget.
 
 ### Q4 2024 (Oct–Dec)
 - Strongest revenue quarter (annual renewal concentration)
 - Professional Services backlog converts to revenue as Q3 implementations complete
-- **Infrastructure incident:** A batch processing architecture change in September triggered unexpected compute scaling in October and November, causing cloud infrastructure overrun.
-- Contract renegotiation with a strategic partner required external legal support (November legal spike)
+- **Infrastructure incident:** A batch processing architecture change in September triggered unexpected compute scaling in October and November, causing cloud infrastructure overrun. This was not budgeted or approved in advance.
+- **Unbudgeted legal cost:** A strategic partner reopened its contract in November, which required external legal counsel. This was not budgeted or approved in advance, so the November legal spike is unexpected.
 
 ---
 

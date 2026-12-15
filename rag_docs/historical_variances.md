@@ -52,11 +52,11 @@
 
 Based on historical analysis, the following patterns are consistent at NovaTech:
 
-1. **Q3 Marketing always runs over budget** — The annual user conference and H2 brand campaign are intentionally front-loaded in Q3. Variances up to +40% in Q3 marketing have been approved and are consistent with the annual marketing plan.
+1. **Q3 marketing overspend is expected only up to the approved amount** — Seasonality is already in the budget. In FY2024 the CEO and CFO approved up to $90,000 extra for Q3 marketing in June, after the budget was locked. Overspend within that amount is expected; anything above it is not.
 
-2. **April T&E spikes are expected** — Sales Kickoff (SKO) occurs every April. T&E variances of +50-60% in April for the Sales department are normal and budgeted.
+2. **An April T&E overspend needs an approval on file** — Sales Kickoff (SKO) occurs every April and a basic event is budgeted. In FY2024 the CFO approved up to $5,000 extra in March, after the budget was locked, to hold it in Las Vegas. Overspend within that amount is expected.
 
-3. **Legal spikes in Q4 are common** — Year-end audit, contract renewals with enterprise customers, and board activities reliably push legal fees 30-50% over monthly budget in November/December.
+3. **Legal spikes are never budgeted** — The audit and routine contract renewals are in the flat monthly budget. A spike means one-off work, such as the Series C preparation in Q4 2023 or the partner contract renegotiation in November 2024. Treat it as unexpected and confirm the scope and end date with the CFO.
 
 4. **Infrastructure costs lag revenue by 60-90 days** — New customer onboarding triggers infrastructure provisioning 2-3 months before revenue recognition, creating temporary COGS overruns that normalize as revenue is recognized.
 

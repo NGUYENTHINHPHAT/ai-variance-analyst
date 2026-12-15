@@ -1,14 +1,13 @@
 ## EXECUTIVE SUMMARY
 
-NovaTech Solutions FY2024 shows a total net variance of -$112K (-0.5%) against budget, 
-masking meaningful divergences at the account level. Revenue underperformed budget by 2.0% 
-(-$257K), driven primarily by a confirmed SaaS revenue miss in Q3 (July–August) following 
-a strategic customer churn event. Partially offsetting, Professional Services Revenue beat 
-plan by 30.2% in October as backlog implementations completed ahead of schedule. On the expense 
-side, Marketing overspent by $87K in Q3 (consistent with the planned NovaSummit brand 
-campaign), Cloud Infrastructure costs exceeded budget by $28K in Q4 (linked to an 
-architecture migration), and Legal fees spiked 64% in November due to strategic contract 
-renegotiations. Five items warrant immediate CFO attention.
+Operating income is $403K (10.4%) below budget year to date. Revenue is $257K (2.0%) under 
+budget and costs are $146K (1.6%) over. The main cause is SaaS revenue, which missed budget 
+by $274K in Sales from July to September after a large customer cancelled and several new 
+customers went live late. Marketing ran $87K over budget in Q3 and Sales travel ran $5K over 
+in April. Both are expected, because the extra spending was approved after the budget was 
+locked. Two cost overruns were not approved in advance: Cloud Infrastructure ($28K over in 
+October and November) and Legal fees ($9K, or 64%, over in November). On the positive side, 
+Professional Services revenue beat budget by 30.2% in October.
 
 ---
 
@@ -16,96 +15,75 @@ renegotiations. Five items warrant immediate CFO attention.
 
 **1. Legal & Professional Fees — G&A — November 2024**
 - Variance: +$9K (+64.0%) — CRITICAL — OVER_BUDGET
-- Driver: Strategic partner contract renegotiation requiring external counsel engagement.  
-  Per the budget assumptions, legal spikes of 50–100% are explicitly noted as possible  
-  due to board-directed or contract-related activity. This is categorized as UNEXPECTED  
-  in timing but not in nature.
-- Status: Requires CFO sign-off; check whether retainer scope has expanded.
+- Driver: A strategic partner reopened its contract, which required external counsel.  
+  The flat $14K monthly budget covers the retainer, audit, and routine renewals only.
+- Status: UNEXPECTED. This cost was not budgeted or approved in advance. The CFO should  
+  confirm the scope and end date of the work.
 
 **2. Travel & Entertainment — Sales — April 2024**
 - Variance: +$5K (+52.9%) — CRITICAL — OVER_BUDGET
-- Driver: Annual Sales Kickoff (SKO) held April 8–10 in Las Vegas. Per the seasonality  
-  calendar, April T&E variances of +50–60% for the Sales department are explicitly  
-  budgeted. This variance is EXPECTED and consistent with plan.
-- Status: No action required. Close monitoring of T&E normalization in May confirmed.
+- Driver: The $9,240 budget assumed a one-day Sales Kickoff (SKO) at the San Jose office.  
+  In March, after the budget was locked, the CFO approved up to $5,000 extra to hold it  
+  in Las Vegas.
+- Status: EXPECTED. The $4,892 overspend is within the approved amount. No action needed.
 
 **3. Marketing & Advertising — Marketing — July 2024**
 - Variance: +$38K (+44.5%) — CRITICAL — OVER_BUDGET
-- Driver: Q3 brand awareness campaign launch and NovaSummit 2024 user conference  
-  preparation. Budget assumptions explicitly state Q3 marketing is front-loaded for  
-  the annual conference; variances up to +40% are planned. July came in at +44.5%,  
-  slightly above the +40% guidance — the excess ~$4K warrants a brief note but is  
-  not material.
-- Status: EXPECTED per plan. Conference spend should normalize sharply in October.
+- Driver: Launch of the financial services brand campaign and a larger presence at the  
+  NovaSummit conference. In June, after the budget was locked, the CEO and CFO approved  
+  up to $90,000 extra for Q3, of which $40,000 was for July.
+- Status: EXPECTED. July is within its approved amount, and so is the full quarter  
+  ($87K of $90K). No action needed.
 
 **4. Product Revenue (SaaS) — Sales — July & August 2024**
 - Variance: -$202K (-20.2% and -23.4%) — HIGH — MISS
-- Driver: Confirmed churn of a financial services customer representing ~$420K ARR  
-  following an M&A event at the customer (flagged in company overview Q3 business events).  
-  Revenue recognition ceased in July; the miss persists through Q3 before partially  
-  recovering as new logos ramp.
-- Status: UNEXPECTED churn event (M&A-driven, not performance-related). Forecast  
-  has been revised to reflect a -5% headwind on 4001 for remainder of year.
+- Driver: A financial services customer (~$420K ARR) cancelled effective July 1 after being  
+  acquired. That explains about $35K per month. The rest comes from new enterprise  
+  customers that went live in October instead of July.
+- Status: UNEXPECTED. SaaS revenue was back to within about 2% of budget in October and  
+  November.
 
 **5. Cloud Infrastructure — Engineering — October & November 2024**
 - Variance: +$17K (+34.9%) and +$12K (+24.4%) — CRITICAL / HIGH — OVER_BUDGET
-- Driver: Architecture migration (batch processing change) in September triggered  
-  unexpected compute auto-scaling in Q4. Per the company overview, an infrastructure  
-  incident in October/November is explicitly documented as a known event.
-- Status: Engineering team has since implemented reserved instance changes. Expect  
-  normalization in December.
+- Driver: A batch processing change in September triggered unexpected compute scaling in  
+  October and November.
+- Status: UNEXPECTED. This cost was not budgeted or approved in advance. November was lower  
+  than October but still well over budget, so Engineering should confirm the fix.
 
 **6. Professional Services Revenue — Sales — October 2024**
 - Variance: +$37K (+30.2%) — CRITICAL — BEAT
-- Driver: Q3 implementations completing ahead of schedule, pulling milestone revenue  
-  recognition into October. Directly tied to the Enterprise logo onboarding backlog  
-  noted in Q3 business events. High-quality favorable variance.
-- Status: Positive. Validate with CS team that remaining milestones are on track for Q4.
+- Driver: Q3 implementation projects finished and their revenue was recognized in October.
+- Status: UNEXPECTED but favorable. Confirm how much is timing that will lower later months.
 
 ---
 
 ## RISK FLAGS
 
-1. **SaaS Revenue Headwind Persists:** The Q3 churn event reduces ARR by ~$420K  
-   annualized. Unless offset by new logo closings in Q4, full-year SaaS revenue  
-   will likely end 3–5% below budget. CRO should provide updated Q4 pipeline confidence  
-   by mid-December.
+1. **Lost SaaS Customer:** The July cancellation removes about $420K of annual recurring  
+   revenue. New customers have covered the gap so far, but the loss carries into FY2025.
 
-2. **Infrastructure Cost Baseline Has Shifted:** The October/November cloud overruns  
-   suggest the prior budget infrastructure cost model may be understated. FY2025  
-   budget should reflect the new compute baseline post-migration, not the legacy rate.
+2. **Cloud Cost Baseline:** If the October and November overruns continue, the $95K monthly  
+   cloud budget is too low. The FY2025 budget should use the cost level after the migration.
 
-3. **Legal Retainer Scope Creep:** A second significant legal spike in the same fiscal  
-   year (Q4 2023 + November 2024) suggests the base legal retainer budget may be  
-   structurally low. Consider increasing the FY2025 legal budget by $5–8K/month  
-   or establishing a $25K contingency reserve.
+3. **Legal Costs:** Legal fees spiked in both Q4 2023 and November 2024, each time from  
+   one-off work that was not budgeted. Further partner negotiations could add cost in  
+   December.
 
-4. **Full-Year Forecast at Risk:** Forecast vs. budget is -0.4%. Combined with the  
-   confirmed SaaS revenue miss and elevated Q4 infrastructure costs, operating margin  
-   will likely end below the -3% target. Recommend updated Q4 scenario modeling  
-   before board presentation.
-
-5. **Sales Capacity Risk:** The Sales Kickoff investment in April and two new rep  
-   hires in May are trailing indicators. If Q4 pipeline coverage is insufficient  
-   (<3x quota), FY2025 H1 revenue is at risk.
+4. **Full-Year Forecast:** The full-year forecast for revenue is 2.1% below budget and the  
+   forecast for costs is 1.6% above, so operating income is likely to finish below budget.
 
 ---
 
 ## RECOMMENDED ACTIONS
 
-1. **CFO Review (This Week):** Obtain invoice detail for November legal fees.  
-   Determine if the strategic partner renegotiation has a defined scope end-date  
-   or if additional engagement is expected in December/Q1.
+1. **Legal (CFO):** Review the November invoices and agree on a scope and end date for the  
+   partner renegotiation.
 
-2. **Revenue Bridge to Board:** Prepare a one-page ARR bridge for the Q3 board  
-   package showing: opening ARR → new logos → expansion → churn (with M&A attribution)  
-   → closing ARR. Contextualize the SaaS miss as a non-recurring churn event.
+2. **Cloud (CTO):** Confirm that the compute scaling issue is fixed and provide an expected  
+   monthly cost for December and FY2025.
 
-3. **Infrastructure Cost Review (Engineering/Finance):** Engineering to provide a  
-   post-migration infrastructure cost run-rate estimate for December and FY2025  
-   planning. Reserve 12% of SaaS revenue (vs. current 11%) as the infrastructure  
-   cost model for FY2025 budgeting.
+3. **SaaS Revenue (CRO):** Show which new customers replaced the lost revenue and list  
+   renewals at risk in Q1.
 
-4. **Q4 Reforecast:** Given 3 material variances with forecast implications (SaaS  
-   revenue, infrastructure, legal), issue a revised full-year forecast by December 15  
-   before the board package is due.
+4. **Forecast (FP&A):** Update the full-year forecast for SaaS revenue, cloud, and legal  
+   before the next board package.
