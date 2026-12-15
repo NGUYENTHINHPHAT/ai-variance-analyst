@@ -26,7 +26,7 @@ Every month-end, finance teams answer the same questions: *Why did marketing spi
 - **SQL data layer (DuckDB):** actuals are extracted from journal-entry lines with month-end close controls (only posted entries in locked periods), and five data-quality checks run before any analysis.
 - **Three-method anomaly detection:** a materiality rule, per-account z-scores, and 3-month trends, implemented in both Python and SQL and tested to give identical results.
 - **Grounded LLM reports:** RAG over company documents (budget assumptions, seasonality, past variances) feeds Claude, which writes an executive summary, driver attribution, risks, and actions.
-- **Hallucination check you can run:** an eval extracts every `$` and `%` figure in a generated report and verifies it traces back to the source data.
+- **Hallucination check you can run:** an eval extracts every `$` and `%` figure in a generated report and verifies it traces back to the source data or a retrieved document.
 - **47 automated tests**, no API key needed.
 
 ## How it works
@@ -52,18 +52,18 @@ The synthetic data includes planted events, a mix of expected and unexpected, fo
 
 | Event | Period | Variance | Expected? |
 |---|---|---|---|
-| Marketing overspend (brand campaign + user conference) | Jul–Sep 2024 | +22–45% | Yes, planned |
+| Marketing overspend (brand campaign + user conference) | Jul–Sep 2024 | +22–45% | Yes, approved after the budget was locked |
 | SaaS revenue miss (enterprise customer churn) | Jul–Sep 2024 | −15–23% | No |
 | Cloud infrastructure spike (architecture migration) | Oct–Nov 2024 | +24–35% | No |
-| Travel spike (sales kickoff) | Apr 2024 | +53% | Yes, planned |
+| Travel spike (sales kickoff) | Apr 2024 | +53% | Yes, approved after the budget was locked |
 | Legal fees spike (contract renegotiation) | Nov 2024 | +64% | No |
 | Professional services revenue beat | Oct–Nov 2024 | +9–30% | No |
 
 ## Testing and evaluation
 
-- **Unit tests (47):** threshold boundaries, z-score and trend detection, deduplication, severity ordering, and revenue beat/miss labeling, on hand-computed fixtures.
+- **Unit tests (51):** threshold boundaries, z-score and trend detection, deduplication, severity ordering, and revenue beat/miss labeling, on hand-computed fixtures.
 - **SQL tests:** small hand-built ledgers check every extract rule and data-quality check; parity tests confirm the SQL pipeline matches the Python engine row for row on the full dataset.
-- **LLM groundedness eval** ([`eval/eval_narrative.py`](eval/eval_narrative.py)): checks that every cited figure matches the source data within rounding, and that all four report sections are present with the executive summary under 150 words. It calls the Claude API, so it runs manually rather than in CI; its parsing logic has its own unit tests. **Latest run (2026-11-24): 0 untraceable figures.**
+- **LLM groundedness eval** ([`eval/eval_narrative.py`](eval/eval_narrative.py)): checks that every cited figure matches the source data or a retrieved document within rounding, and that all four report sections are present with the executive summary under 150 words. It calls the Claude API, so it runs manually rather than in CI; its parsing logic has its own unit tests. **Latest run (2026-11-24): 0 untraceable figures.**
 
 ```bash
 pytest tests/          # no API key needed

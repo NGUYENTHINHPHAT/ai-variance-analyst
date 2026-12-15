@@ -4,9 +4,9 @@ Groundedness + structure eval for llm_analyst.py's generated narrative.
 The README's headline claim is "no hallucination, full auditability." This
 script is what actually tests that, instead of it being an unverified claim:
 every dollar amount and percentage the model cites in its report must trace
-back to the variance_data/summary_metrics JSON that was in its prompt. A
-number that matches nothing in the source data (within a small rounding
-tolerance) is a hallucination candidate.
+back to the variance_data/summary_metrics JSON or the retrieved company
+documents that were in its prompt. A number that matches nothing in those
+sources (within a small rounding tolerance) is a hallucination candidate.
 
 This is NOT a pytest unit test. It calls the real Claude API (costs money,
 needs ANTHROPIC_API_KEY) and depends on live/regenerated data, so it isn't
@@ -80,8 +80,12 @@ def extract_percentages(text: str) -> list[float]:
 
 # ── source-of-truth number pools ─────────────────────────────────────────────
 
-def build_source_pools(variance_data: list[dict], summary_metrics: dict):
-    """Every $ and % figure the model was actually given, as two flat pools."""
+def build_source_pools(variance_data: list[dict], summary_metrics: dict, rag_context: str = ""):
+    """Every $ and % figure the model was actually given, as two flat pools.
+
+    rag_context is the retrieved document text. Its figures (e.g. an approved
+    spending amount) are legitimate sources too.
+    """
     dollar_pool, pct_pool = set(), set()
 
     for row in variance_data:
@@ -100,6 +104,9 @@ def build_source_pools(variance_data: list[dict], summary_metrics: dict):
             pct_pool.add(round(abs(val) * 100, 2))
         else:
             dollar_pool.add(round(abs(val), 2))
+
+    dollar_pool.update(round(v, 2) for v in extract_dollar_amounts(rag_context))
+    pct_pool.update(round(v, 2) for v in extract_percentages(rag_context))
 
     return dollar_pool, pct_pool
 
@@ -198,21 +205,21 @@ def run_full_report_eval(analyst: VarianceAnalyst, rag: FinancialRAG) -> bool:
     metrics = compute_summary_metrics(df)
     top_variances = get_top_variances(report, n=8)  # mirrors app.py's default slider value
 
-    # Mirror app.py's exact context-building: retrieve per top-5 variance, truncate to 400 chars.
+    # Mirror app.py's exact context-building: retrieve per top-5 variance.
     full_context = ""
     for var in top_variances[:5]:
         ctx = rag.retrieve_for_variance(
             var["account"], var["department"], var["period"],
             float(var["variance_pct"].replace("%", "").replace("+", "")) / 100,
         )
-        full_context += f"\n\n### Context for {var['account']} ({var['department']}, {var['period']}):\n{ctx[:400]}"
+        full_context += f"\n\n### Context for {var['account']} ({var['department']}, {var['period']}):\n{ctx}"
 
     report_text = analyst.generate_full_report(top_variances, metrics, full_context)
     print("\n--- generated report ---\n")
     print(report_text)
     print("\n--- checks ---")
 
-    dollar_pool, pct_pool = build_source_pools(top_variances, metrics)
+    dollar_pool, pct_pool = build_source_pools(top_variances, metrics, full_context)
     g = check_groundedness(report_text, dollar_pool, pct_pool)
     g_ok = print_groundedness("full report", g)
     s_ok = print_structure(check_structure(report_text))
@@ -248,7 +255,7 @@ def run_drilldown_eval(analyst: VarianceAnalyst, rag: FinancialRAG) -> bool:
         "variance_amt": f"${variance:+,.0f}",
         "variance_pct": f"{row['variance_pct']:+.1%}",
     }]
-    dollar_pool, pct_pool = build_source_pools(variance_data, {})
+    dollar_pool, pct_pool = build_source_pools(variance_data, {}, ctx)
     g = check_groundedness(text, dollar_pool, pct_pool)
     return print_groundedness("drill-down", g)
 

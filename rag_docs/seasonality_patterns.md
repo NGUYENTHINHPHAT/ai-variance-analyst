@@ -9,9 +9,9 @@ NovaTech's revenue follows a predictable back-half weighted pattern:
 | Quarter | Revenue Mix | Key Driver |
 |---|---|---|
 | Q1 | 21% of annual | Slow procurement; new logos from Q4 pipeline begin ramping |
-| Q2 | 24% of annual | Sales velocity picks up; SKO impact on pipeline |
+| Q2 | 25% of annual | Sales velocity picks up; SKO impact on pipeline |
 | Q3 | 26% of annual | Strong renewal cycle; conference drives awareness |
-| Q4 | 29% of annual | Strongest quarter; year-end budget flush by customers, renewal concentration |
+| Q4 | 28% of annual | Strongest quarter; year-end budget flush by customers, renewal concentration |
 
 **Month-specific patterns:**
 - **January:** Softest month; customer IT freezes from holidays, procurement restarts
@@ -25,10 +25,12 @@ NovaTech's revenue follows a predictable back-half weighted pattern:
 
 ## Expense Seasonality Calendar
 
+The monthly budget already includes these patterns. They explain why a month is high, not why it is over budget.
+
 ### January
 - Infrastructure: Normal
 - Salaries: Normal (prior year merit ended; new merit effective April)
-- Legal/Audit: Audit fieldwork begins (expect +15-20% vs monthly avg)
+- Legal/Audit: Audit fieldwork begins (fees are spread evenly over the year, so no spike)
 - Marketing: Low (Q1 digital only)
 
 ### February
@@ -39,8 +41,8 @@ NovaTech's revenue follows a predictable back-half weighted pattern:
 - T&E: Slight increase (end-of-quarter customer visits)
 - No major events
 
-### April ⚡ HIGH VARIANCE MONTH
-- **T&E: SPIKE +50-60%** — Sales Kickoff (SKO) typically held first two weeks of April
+### April ⚡ SALES KICKOFF MONTH
+- **T&E: OVER BUDGET, APPROVED** — The budget assumed a one-day Sales Kickoff (SKO) at the San Jose office. In March 2024 the CFO approved up to $5,000 extra for Sales to hold it in Las Vegas
 - Salaries: +3-4% step change from annual merit increase (effective April 1)
 - Marketing: Moderate (Q2 digital campaign launch)
 
@@ -52,16 +54,16 @@ NovaTech's revenue follows a predictable back-half weighted pattern:
 - Marketing: Moderate (end of H1 digital campaign)
 - T&E: Slight increase (CAB meeting and end-of-quarter customer events)
 
-### July ⚡ MARKETING SPIKE MONTH
-- **Marketing: BEGINS RAMP** — H2 brand campaign and user conference preparation begins
+### July ⚡ MARKETING PEAK
+- **Marketing: OVER BUDGET, APPROVED** — Highest marketing month: the financial services brand campaign launches and NovaSummit deposits are paid. Up to $40,000 over budget was approved in June 2024
 - Infrastructure: May see provisioning costs for new Q2 logos going live
 
 ### August
-- **Marketing: ELEVATED** — Conference sponsorship payments due, campaign in full swing
+- **Marketing: OVER BUDGET, APPROVED** — Campaign in full swing and NovaSummit sponsorship payments due. Up to $33,000 over budget was approved in June 2024
 - General: Vacation season; some purchase orders delayed to September
 
-### September ⚡ MARKETING PEAK
-- **Marketing: PEAK** — User conference (NovaSummit) occurs; largest single-month marketing event
+### September ⚡ NOVASUMMIT CONFERENCE
+- **Marketing: OVER BUDGET, APPROVED** — User conference (NovaSummit) takes place, but most of it was paid in July and August. Up to $17,000 over budget was approved in June 2024
 - T&E: Elevated for conference attendance
 - Infrastructure: Q3 implementations going live can cause temporary spike
 
@@ -70,13 +72,13 @@ NovaTech's revenue follows a predictable back-half weighted pattern:
 - Marketing: Drops sharply post-conference
 - T&E: Customer advisory board meeting
 
-### November ⚡ LEGAL/AUDIT MONTH
-- **Legal: ELEVATED** — Year-end audit preparation, contract renewals with legal review
+### November ⚡ UNBUDGETED LEGAL COST
+- **Legal & Professional Fees: OVER BUDGET, NOT APPROVED** — Audit preparation and routine renewals are in the flat monthly budget, so November is not a seasonal peak. The November 2024 overspend came from a strategic partner reopening its contract, which required external counsel
 - Commissions: Often elevated as Q4 deals close early
 - Revenue: Strong (renewal concentration)
 
 ### December
-- Legal/Audit: Audit fees peak (year-end procedures)
+- Legal/Audit: Year-end audit procedures (fees are spread evenly over the year, so no spike)
 - T&E: Holiday events, year-end customer dinners
 - Revenue: Strong (year-end customer budget spend, renewals)
 
@@ -87,12 +89,12 @@ NovaTech's revenue follows a predictable back-half weighted pattern:
 | Event | Timing | Affected Accounts |
 |---|---|---|
 | Annual Merit Increase | April 1 | 6001 |
-| Sales Kickoff (SKO) | April 8-10 | 6004 |
+| Sales Kickoff (SKO) in Las Vegas, extra cost approved March 2024 | April 8-10 | 6004 |
 | New Hire Start Dates | Feb (2 Eng), May (2 Sales, 1 CS), Aug (1 Product) | 6001 |
 | NovaSummit User Conference | September 17-18 | 6003, 6004 |
 | Customer Advisory Board | June 12, October 15 | 6004 |
 | Annual Audit | Jan fieldwork, Nov completion | 6008 |
-| Q3 Brand Campaign | July-September | 6003 |
+| Q3 Brand Campaign, extra cost approved June 2024 | July-September | 6003 |
 | Infrastructure Architecture Migration | September-October | 5001 |
-| Strategic Partner Contract Renegotiation | November | 6008 |
-| Enterprise Customer Churn (Financial Services) | August | 4001 |
+| Strategic Partner Contract Renegotiation (unbudgeted, not approved in advance) | November | 6008 |
+| Enterprise Customer Churn (Financial Services) | July | 4001 |

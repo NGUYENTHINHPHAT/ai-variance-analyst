@@ -379,7 +379,7 @@ with tab2:
                         var["account"], var["department"],
                         var["period"], float(var["variance_pct"].replace("%", "").replace("+", "")) / 100
                     )
-                    full_context += f"\n\n### Context for {var['account']} ({var['department']}, {var['period']}):\n{ctx[:400]}"
+                    full_context += f"\n\n### Context for {var['account']} ({var['department']}, {var['period']}):\n{ctx}"
 
             with st.spinner("Claude is analyzing the variances..."):
                 try:

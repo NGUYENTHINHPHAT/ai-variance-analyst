@@ -5,6 +5,7 @@ Embeds company documents and retrieves relevant context for variance explanation
 
 import os
 import json
+import re
 from pathlib import Path
 import numpy as np
 
@@ -27,25 +28,37 @@ CHROMA_DIR     = "data/chroma_db"
 COLLECTION_NAME= "novatech_financial_context"
 EMBED_MODEL    = "all-MiniLM-L6-v2"
 TOP_K          = 5
-CHUNK_SIZE     = 600   # characters
+CHUNK_SIZE     = 800   # characters; longer sections are split
 CHUNK_OVERLAP  = 100
 
 
 def chunk_document(text: str, source: str) -> list[dict]:
-    """Split document into overlapping chunks."""
-    chunks = []
-    start = 0
-    while start < len(text):
-        end = start + CHUNK_SIZE
-        chunk = text[start:end]
-        if chunk.strip():
-            chunks.append({
-                "text": chunk.strip(),
-                "source": source,
-                "chunk_id": f"{source}_{len(chunks)}",
-            })
-        start += CHUNK_SIZE - CHUNK_OVERLAP
-    return chunks
+    """Split a markdown document into one chunk per heading section.
+
+    Keeping a section whole keeps related facts (what was budgeted, what was
+    approved, by whom) in the same chunk. Sections longer than CHUNK_SIZE are
+    split into overlapping pieces, and each piece repeats the section heading.
+    """
+    pieces = []
+    for section in re.split(r"(?m)^(?=#{1,3} )", text):
+        section = section.strip().strip("-").strip()
+        heading, _, body = section.partition("\n")
+        if not body.strip():
+            continue
+        if len(section) <= CHUNK_SIZE:
+            pieces.append(section)
+            continue
+        start = 0
+        while start < len(body):
+            pieces.append(f"{heading}\n{body[start:start + CHUNK_SIZE].strip()}")
+            if start + CHUNK_SIZE >= len(body):
+                break
+            start += CHUNK_SIZE - CHUNK_OVERLAP
+
+    return [
+        {"text": piece, "source": source, "chunk_id": f"{source}_{i}"}
+        for i, piece in enumerate(pieces)
+    ]
 
 
 def load_rag_documents(docs_dir: str = RAG_DOCS_DIR) -> list[dict]:

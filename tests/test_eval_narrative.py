@@ -68,6 +68,19 @@ def test_build_source_pools_from_variance_data_and_summary_metrics():
     assert 5.23 in pct_pool
 
 
+def test_build_source_pools_includes_figures_from_retrieved_documents():
+    variance_data = [{"budget": "$9,240", "actual": "$14,132", "variance_amt": "$+4,892", "variance_pct": "+52.9%"}]
+    context = "The CFO approved up to $5,500 extra in March. Gross churn is assumed at 6%."
+    text = "The CFO approved $5,500 extra, but $7,700 was spent elsewhere."
+
+    dollar_pool, pct_pool = build_source_pools(variance_data, {}, context)
+    assert 6.0 in pct_pool
+    assert check_groundedness(text, dollar_pool, pct_pool)["ungrounded"] == [7_700.0]
+
+    dollar_pool, pct_pool = build_source_pools(variance_data, {})
+    assert check_groundedness(text, dollar_pool, pct_pool)["ungrounded"] == [5_500.0, 7_700.0]
+
+
 # ── grounding tolerance ───────────────────────────────────────────────────────
 
 def test_is_grounded_within_and_outside_tolerance():
